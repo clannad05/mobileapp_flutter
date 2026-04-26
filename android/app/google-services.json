@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "957088846063",
+    "firebase_url": "https://majdiassesment-70a2d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "majdiassesment-70a2d",
+    "storage_bucket": "majdiassesment-70a2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957088846063:android:0ffab823ab8fe561b94b1a",
+        "android_client_info": {
+          "package_name": "com.example.projects"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiD8HiP6xQrkegaiMORC3C0uBxjpJeeVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
